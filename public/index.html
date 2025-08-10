@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lost & Found</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Lost &amp; Found — Hackathon</h1>
+  </header>
+  <main>
+    <section class="card">
+      <h2>Report an Item</h2>
+      <form id="reportForm">
+        <label>Name</label>
+        <input name="name" required />
+        <label>Description</label>
+        <textarea name="description"></textarea>
+        <label>Location</label>
+        <input name="location" />
+        <label>Type</label>
+        <select name="type">
+          <option value="LOST">Lost</option>
+          <option value="FOUND">Found</option>
+        </select>
+        <label>Photo</label>
+        <input type="file" name="photo" accept="image/*" />
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Search / Browse</h2>
+      <input id="search" placeholder="search name, desc, or location" />
+      <select id="filterType">
+        <option value="">All</option>
+        <option value="LOST">Lost</option>
+        <option value="FOUND">Found</option>
+      </select>
+      <div id="items"></div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
